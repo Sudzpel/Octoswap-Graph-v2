@@ -1,0 +1,14 @@
+{
+  "extends": "@graphprotocol/graph-ts/types/tsconfig.base.json",
+  "compilerOptions": {
+    "target": "ES2020", // which JS features TS can emit
+    "module": "commonjs",
+    "lib": ["ES2020"], // <–– pull in Promise, Map, etc.
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "noLib": false
+  },
+  "include": ["abis/**/*.json"]
+}
