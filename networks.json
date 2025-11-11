@@ -1,8 +1,8 @@
 {
-  "monad-testnet": {
+  "monad": {
     "Factory": {
-      "address": "0xD404cbEE8213aD72f545c07fA47c320CAB86677b",
-      "startBlock": 17425155
+      "address": "0x30Db57A29ACf3641dfc3885AF2e5f1F5A408D9CB",
+      "startBlock": 33818287
     }
   }
 }

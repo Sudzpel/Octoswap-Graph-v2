@@ -1,6 +1,6 @@
 import { Address, BigInt } from "@graphprotocol/graph-ts";
 
-export const FACTORY_ADDRESS = "0x961235a9020B05C44DF1026D956D1F4D78014276";
+export const FACTORY_ADDRESS = "0x30Db57A29ACf3641dfc3885AF2e5f1F5A408D9CB";
 
 export const ROLL_DELETE_HOUR = 768;
 export const ROLL_DELETE_MINUTE = 1680;
@@ -11,15 +11,12 @@ export const ROLL_DELETE_MINUTE_LIMITER = BigInt.fromI32(1000);
 // token where amounts should contribute to tracked volume and liquidity
 // usually tokens that many tokens are paired with s
 export const WHITELIST_TOKENS: string[] = [
-  "0x760AfE86e5de5fa0Ee542fc7B7B713e1c5425701", // WMON
-  "0xB5a30b0FDc5EA94A52fDc42e3E9760Cb8449Fb37", // WETH
-  "0xf817257fed379853cDe0fa4F97AB987181B1E5Ea", // USDC
-  "0x88b8E2161DEDC77EF4ab7585569D2415a1C1055D", // USDT
+  "0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A", // WMON
+  "0x754704Bc059F8C67012fEd69BC8A327a5aafb603", // USDC
 ];
 
 export const STABLE_COINS: string[] = [
-  "0xf817257fed379853cDe0fa4F97AB987181B1E5Ea", // USDC
-  "0x88b8E2161DEDC77EF4ab7585569D2415a1C1055D", // USDT
+  "0x754704Bc059F8C67012fEd69BC8A327a5aafb603", // USDC
 ];
 
 export const SKIP_POOLS: string[] = [];
